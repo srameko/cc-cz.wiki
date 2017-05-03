@@ -9,4 +9,4 @@
 - [ ] Applocker
 - [ ] ICS, strict separation
 - [ ] mngmnt only from administrators machines
-- [ ] change default passwords
+- [ ] change default passwords (everywhere)
