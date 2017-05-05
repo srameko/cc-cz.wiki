@@ -3,12 +3,13 @@
 - [ ] FW rules (min. FW, +DMZ, SRVs)
 - [ ] FW rules (per service, only allowed machines)
 - [ ] FW default policy : DENY
+- [ ] FW@ICS
 - [ ] BLOCK IPv6
 - [ ] check FW (enhanced OpenSSH,RAT,...)
-- [ ] check last changed files
+- [ ] check@ALL last changed files
 - [ ] check rights/ownership (/var/www)
 - [ ] block RT IPs (after incident is confirmed -- evidence!)
-- [ ] Applocker
+- [ ] Applocker@Windows domain
 - [ ] ICS, strict separation
 - [ ] mngmnt only from administrators machines
 - [ ] change default passwords (everywhere)
