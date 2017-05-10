@@ -13,3 +13,4 @@
 - [ ] ICS, strict separation
 - [ ] mngmnt only from administrators machines
 - [ ] change default passwords (everywhere)
+- [ ] /etc/hosts.allow and /etc/hosts.deny (fw, dmz, srv and ics segment)
