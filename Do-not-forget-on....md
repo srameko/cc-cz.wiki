@@ -7,6 +7,7 @@
 - [ ] BLOCK IPv6
 - [ ] check FW (enhanced OpenSSH,RAT,...)
 - [ ] check@ALL last changed files
+- [ ] shellshock (check each webserver)
 - [ ] check rights/ownership (/var/www)
 - [ ] block RT IPs (after incident is confirmed -- evidence!)
 - [ ] Applocker@Windows domain
